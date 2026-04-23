@@ -1,0 +1,292 @@
+<!doctype html>
+
+<html class="dark" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>Terra - Meal Planner</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;family=Public+Sans:wght@400;500;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<style type="text/tailwindcss">
+			@theme {
+				--color-bg-primary: #121212;
+				--color-bg-secondary: #1e1e1e;
+				--color-bg-tertiary: #2a2a2a;
+				--color-border-color: #333333;
+				--color-text-primary: #ffffff;
+				--color-text-secondary: #a0a0a0;
+				--color-accent-primary: #ffd700;
+				--color-accent-secondary: #333333;
+				--font-sans: 'Inter', sans-serif;
+			}
+
+			.material-symbols-outlined {
+				font-variation-settings:
+					'FILL' 0,
+					'wght' 400,
+					'GRAD' 0,
+					'opsz' 24;
+			}
+			.material-symbols-outlined.fill {
+				font-variation-settings:
+					'FILL' 1,
+					'wght' 400,
+					'GRAD' 0,
+					'opsz' 24;
+			}
+
+			body {
+				font-family: var(--font-sans);
+				background-color: var(--color-bg-primary);
+				color: var(--color-text-primary);
+			}
+		</style>
+	</head>
+	<body class="flex min-h-screen bg-bg-primary text-text-primary antialiased">
+		<!-- Collapsible Sidebar -->
+		<nav
+			class="group fixed top-0 left-0 z-50 hidden h-full w-16 flex-col overflow-hidden border-r border-border-color bg-bg-secondary transition-all duration-300 hover:w-64 md:flex"
+		>
+			<div class="flex h-full flex-col items-center gap-6 p-4 group-hover:items-start">
+				<div
+					class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-secondary"
+				>
+					<img
+						alt="User"
+						class="h-full w-full rounded-full object-cover"
+						src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPtaq7j_SVnOI4FkbB3ce0khqFdWNF8gxyzTRz2U6efce389DK3tr1qIlzD6MnP7pxKP3bqUiG4wy2b7yzA_ac91dVSi8op0Ud3eBOv7m0EqwH2Ymv_u9n3MGDaygo3wvFuJU71wC_hRNCySuM6qC37MdJsx7FBNiQxsPp5Rv_HOK4yB4Kn9YYgoI3uraF7n6PqWCc6lfvHkceItSerxhIXKga-_q2RbbJUK8twNjM00FZx4Gqh_T3Cm5blnvE3abUN5nM8MriMGUm"
+					/>
+				</div>
+				<ul class="flex w-full flex-col gap-4">
+					<li>
+						<a
+							class="flex w-full items-center gap-4 rounded-lg bg-accent-primary/10 p-2 text-accent-primary"
+							href="#"
+						>
+							<span class="material-symbols-outlined shrink-0">calendar_month</span>
+							<span
+								class="font-medium whitespace-nowrap opacity-0 transition-opacity group-hover:opacity-100"
+								>Daily Planner</span
+							>
+						</a>
+					</li>
+					<li>
+						<a
+							class="flex w-full items-center gap-4 rounded-lg p-2 text-text-secondary transition-colors hover:bg-bg-tertiary hover:text-text-primary"
+							href="#"
+						>
+							<span class="material-symbols-outlined shrink-0">folder</span>
+							<span
+								class="font-medium whitespace-nowrap opacity-0 transition-opacity group-hover:opacity-100"
+								>Projects</span
+							>
+						</a>
+					</li>
+					<li>
+						<a
+							class="flex w-full items-center gap-4 rounded-lg p-2 text-text-secondary transition-colors hover:bg-bg-tertiary hover:text-text-primary"
+							href="#"
+						>
+							<span class="material-symbols-outlined shrink-0">list_alt</span>
+							<span
+								class="font-medium whitespace-nowrap opacity-0 transition-opacity group-hover:opacity-100"
+								>Routines</span
+							>
+						</a>
+					</li>
+					<li>
+						<a
+							class="flex w-full items-center gap-4 rounded-lg p-2 text-text-secondary transition-colors hover:bg-bg-tertiary hover:text-text-primary"
+							href="#"
+						>
+							<span class="material-symbols-outlined shrink-0">inbox</span>
+							<span
+								class="font-medium whitespace-nowrap opacity-0 transition-opacity group-hover:opacity-100"
+								>Task Dump</span
+							>
+						</a>
+					</li>
+				</ul>
+			</div>
+		</nav>
+		<!-- Main Content -->
+		<div class="flex min-w-0 flex-1 flex-col md:ml-16">
+			<!-- Header -->
+			<header
+				class="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-border-color bg-bg-primary px-6"
+			>
+				<div class="flex items-center gap-4 text-sm text-text-secondary">
+					<span class="font-medium text-text-primary">Daily Planner</span>
+					<span>/</span>
+					<span class="flex cursor-pointer items-center gap-1 hover:text-text-primary"
+						><span class="material-symbols-outlined text-[16px]">folder</span> Workspace</span
+					>
+					<span class="flex cursor-pointer items-center gap-1 hover:text-text-primary"
+						><span class="material-symbols-outlined text-[16px]">deployed_code</span> Project</span
+					>
+					<span class="flex cursor-pointer items-center gap-1 text-accent-primary"
+						><span class="material-symbols-outlined text-[16px]">card_giftcard</span> Login / Sign
+						Up for more</span
+					>
+				</div>
+				<div class="flex items-center gap-6 text-sm text-text-secondary">
+					<button class="flex items-center gap-1 transition-colors hover:text-text-primary">
+						<span class="material-symbols-outlined text-[18px]">mail</span>
+						Feedback
+					</button>
+					<button class="flex items-center gap-1 transition-colors hover:text-text-primary">
+						<span class="material-symbols-outlined text-[18px]">music_note</span>
+						Focus
+					</button>
+					<div class="font-medium text-text-primary">
+						12 : 56 <span class="text-xs text-text-secondary">PM</span>
+					</div>
+				</div>
+			</header>
+			<!-- Sub-Nav & Controls -->
+			<div class="flex items-center justify-between px-6 py-4">
+				<div class="flex items-center gap-2">
+					<button
+						class="flex items-center gap-2 rounded-md bg-accent-primary px-4 py-2 text-sm font-semibold text-bg-primary"
+					>
+						<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+						Daily Planner
+					</button>
+					<button
+						class="flex items-center gap-2 rounded-md border border-border-color bg-bg-secondary px-4 py-2 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+					>
+						<span class="material-symbols-outlined text-[18px]">repeat</span>
+						Routine
+					</button>
+					<button
+						class="flex items-center gap-2 rounded-md border border-border-color bg-bg-secondary px-4 py-2 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+					>
+						<span class="material-symbols-outlined text-[18px]">inbox</span>
+						Task Dump
+					</button>
+				</div>
+				<div class="flex items-center gap-2">
+					<button
+						class="rounded-md border border-border-color bg-bg-secondary px-4 py-1.5 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+					>
+						Today
+					</button>
+					<button
+						class="flex items-center justify-center rounded-md border border-border-color bg-bg-secondary p-1.5 text-text-secondary transition-colors hover:text-text-primary"
+					>
+						<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+					</button>
+					<div class="ml-2 flex items-center">
+						<button class="p-1 text-text-secondary transition-colors hover:text-text-primary">
+							<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+						</button>
+						<button class="p-1 text-text-secondary transition-colors hover:text-text-primary">
+							<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+						</button>
+					</div>
+				</div>
+			</div>
+			<!-- Custom Sub-Nav for requested edit -->
+			<div class="px-6 pb-4">
+				<div class="flex items-center gap-6 border-b border-border-color">
+					<a
+						class="border-b-2 border-accent-primary px-1 pb-2 text-sm font-semibold text-accent-primary"
+						href="#"
+						>Planner</a
+					>
+					<a
+						class="px-1 pb-2 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+						href="#"
+						>Recipes</a
+					>
+					<a
+						class="px-1 pb-2 text-sm font-medium text-text-secondary transition-colors hover:text-text-primary"
+						href="#"
+						>Grocery List</a
+					>
+				</div>
+			</div>
+			<!-- Main Canvas: Days Grid -->
+			<main class="flex-1 overflow-x-auto overflow-y-hidden p-6 pt-0">
+				<div class="flex h-full min-w-max gap-4">
+					<!-- Wednesday -->
+					<div
+						class="flex h-full w-[380px] flex-col rounded-xl border border-transparent bg-bg-secondary p-5"
+					>
+						<div
+							class="mb-6 flex items-center justify-between text-xs font-semibold tracking-wider text-text-secondary"
+						>
+							<span>WEDNESDAY, 22 APRIL</span>
+						</div>
+						<div
+							class="flex flex-1 flex-col items-center justify-center text-text-secondary opacity-50"
+						>
+							<span class="material-symbols-outlined mb-2 text-4xl">check_box</span>
+							<p class="mb-1 text-sm">No meals planned</p>
+							<a class="text-xs underline hover:text-text-primary" href="#">Add a new meal</a>
+						</div>
+					</div>
+					<!-- Thursday (Today - Highlighted) -->
+					<div
+						class="flex h-full w-[380px] flex-col rounded-xl border border-accent-primary bg-bg-secondary p-5"
+					>
+						<div
+							class="mb-6 flex items-center justify-between text-xs font-semibold tracking-wider text-text-secondary"
+						>
+							<span>THURSDAY, 23 APRIL</span>
+							<span class="text-accent-primary">TODAY</span>
+						</div>
+						<div
+							class="flex flex-1 flex-col items-center justify-center text-text-secondary opacity-50"
+						>
+							<span class="material-symbols-outlined mb-2 text-4xl">check_box</span>
+							<p class="mb-1 text-sm">No meals planned</p>
+							<a class="text-xs underline hover:text-text-primary" href="#">Add a new meal</a>
+						</div>
+					</div>
+					<!-- Friday -->
+					<div
+						class="flex h-full w-[380px] flex-col rounded-xl border border-transparent bg-bg-secondary p-5"
+					>
+						<div
+							class="mb-6 flex items-center justify-between text-xs font-semibold tracking-wider text-text-secondary"
+						>
+							<span>FRIDAY, 24 APRIL</span>
+						</div>
+						<div
+							class="flex flex-1 flex-col items-center justify-center text-text-secondary opacity-50"
+						>
+							<span class="material-symbols-outlined mb-2 text-4xl">check_box</span>
+							<p class="mb-1 text-sm">No meals planned</p>
+							<a class="text-xs underline hover:text-text-primary" href="#">Add a new meal</a>
+						</div>
+					</div>
+					<!-- Saturday -->
+					<div
+						class="flex h-full w-[380px] flex-col rounded-xl border border-transparent bg-bg-secondary p-5"
+					>
+						<div
+							class="mb-6 flex items-center justify-between text-xs font-semibold tracking-wider text-text-secondary"
+						>
+							<span>SATURDAY, 25 APRIL</span>
+						</div>
+						<div
+							class="flex flex-1 flex-col items-center justify-center text-text-secondary opacity-50"
+						>
+							<span class="material-symbols-outlined mb-2 text-4xl">check_box</span>
+							<p class="mb-1 text-sm">No meals planned</p>
+							<a class="text-xs underline hover:text-text-primary" href="#">Add a new meal</a>
+						</div>
+					</div>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>

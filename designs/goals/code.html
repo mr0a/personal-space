@@ -1,0 +1,253 @@
+<!doctype html>
+
+<html class="dark" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+		<title>Terra Productivity - Active Pursuits</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;family=Public+Sans:wght@400;500;700&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body class="flex h-screen overflow-hidden bg-[#121212] font-['Nunito_Sans'] text-[#e0e0e0]">
+		<!-- SideNavBar -->
+		<nav
+			class="fixed top-0 left-0 z-50 flex h-screen w-16 flex-col gap-4 border-r border-white/5 bg-[#121212] p-4 transition-all duration-300 md:w-64"
+		>
+			<!-- Header / Logo Area -->
+			<div class="mb-6 flex items-center justify-center gap-3 px-2 md:justify-start">
+				<div
+					class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-yellow-500/20 text-yellow-500"
+				>
+					<span class="material-symbols-outlined text-lg">psychiatry</span>
+				</div>
+				<div class="hidden md:block">
+					<h2 class="font-['Literata'] text-base font-semibold text-white">Terra</h2>
+				</div>
+			</div>
+			<!-- Links -->
+			<a
+				class="flex items-center justify-center gap-3 rounded-xl px-2 py-2 text-sm text-stone-400 transition-colors hover:text-white md:justify-start md:px-3"
+				href="#"
+			>
+				<span class="material-symbols-outlined text-xl">today</span>
+				<span class="hidden md:block">Daily View</span>
+			</a>
+			<a
+				class="flex items-center justify-center gap-3 rounded-xl bg-yellow-500 px-2 py-2 text-sm font-medium text-black transition-colors md:justify-start md:px-3"
+				href="#"
+			>
+				<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1"
+					>folder_open</span
+				>
+				<span class="hidden md:block">Projects</span>
+			</a>
+			<a
+				class="flex items-center justify-center gap-3 rounded-xl px-2 py-2 text-sm text-stone-400 transition-colors hover:text-white md:justify-start md:px-3"
+				href="#"
+			>
+				<span class="material-symbols-outlined text-xl">auto_awesome</span>
+				<span class="hidden md:block">Habits</span>
+			</a>
+			<a
+				class="flex items-center justify-center gap-3 rounded-xl px-2 py-2 text-sm text-stone-400 transition-colors hover:text-white md:justify-start md:px-3"
+				href="#"
+			>
+				<span class="material-symbols-outlined text-xl">edit_note</span>
+				<span class="hidden md:block">Journal</span>
+			</a>
+			<a
+				class="flex items-center justify-center gap-3 rounded-xl px-2 py-2 text-sm text-stone-400 transition-colors hover:text-white md:justify-start md:px-3"
+				href="#"
+			>
+				<span class="material-symbols-outlined text-xl">inventory_2</span>
+				<span class="hidden md:block">Archive</span>
+			</a>
+			<!-- Bottom Nav -->
+			<div class="mt-auto flex flex-col gap-2">
+				<a
+					class="flex items-center justify-center gap-3 rounded-xl px-2 py-2 text-sm text-stone-400 transition-colors hover:text-white md:justify-start md:px-3"
+					href="#"
+				>
+					<span class="material-symbols-outlined text-xl">settings</span>
+					<span class="hidden md:block">Settings</span>
+				</a>
+				<div
+					class="mx-auto mt-2 flex h-8 w-8 items-center justify-center overflow-hidden rounded-full bg-stone-800 md:mx-0 md:h-10 md:w-10"
+				>
+					<img
+						alt="User Workspace Avatar"
+						class="h-full w-full object-cover"
+						src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3rkHyPdhGy4Z08rKxUO9uf2TriwQ5WEgTMvNP1qd5i3B580BTYiZu-cr8dMGWYmYtb-ISrcYSrLwIYyBkokW3yeY5jahygRJ9hUNMJPt5HIBi7o3tZ7dSqOf03J3rdhWnn9wqfDLHN0dMEnKWZXO5qJm_qqeU6L895kJdFl_5VjU3APeAqEehFfnj1yEh9V4jjn4dgbiXirQsZbnsqej56UVZp7LIcZUBSsd3boY3ADTTSi7vjPbSb5-2-w5-pZl7OLPzZWwlTEFs"
+					/>
+				</div>
+			</div>
+		</nav>
+		<!-- Main Content Area -->
+		<div class="ml-16 flex h-screen flex-1 flex-col overflow-hidden bg-[#1a1a1a] md:ml-64">
+			<!-- TopNavBar -->
+			<header
+				class="top-0 z-40 flex h-14 w-full shrink-0 items-center justify-between border-b border-white/5 bg-[#121212] px-6"
+			>
+				<div class="flex items-center gap-6 text-sm text-stone-400">
+					<span class="hidden font-medium text-white md:inline">Workspace / Projects</span>
+					<a class="flex items-center gap-1 transition-colors hover:text-yellow-500" href="#"
+						><span class="material-symbols-outlined text-[16px]">lock</span> Login / Sign Up</a
+					>
+				</div>
+				<div class="flex items-center gap-6 text-sm text-stone-400">
+					<button class="flex items-center gap-1 transition-colors hover:text-white">
+						<span class="material-symbols-outlined text-[16px]">chat_bubble</span> Feedback
+					</button>
+					<button class="flex items-center gap-1 transition-colors hover:text-white">
+						<span class="material-symbols-outlined text-[16px]">center_focus_strong</span> Focus
+					</button>
+					<span class="font-mono text-white">12:56 PM</span>
+				</div>
+			</header>
+			<!-- Sub TopNavBar -->
+			<nav
+				class="no-scrollbar flex h-12 w-full shrink-0 items-center gap-6 overflow-x-auto border-b border-white/5 bg-[#1a1a1a] px-6"
+			>
+				<a class="text-sm font-medium whitespace-nowrap text-yellow-500" href="#"
+					>Active Pursuits</a
+				>
+				<a
+					class="text-sm font-medium whitespace-nowrap text-stone-400 transition-colors hover:text-white"
+					href="#"
+					>Insights</a
+				>
+				<a
+					class="text-sm font-medium whitespace-nowrap text-stone-400 transition-colors hover:text-white"
+					href="#"
+					>Reflections</a
+				>
+			</nav>
+			<!-- Scrollable Content Canvas -->
+			<main class="flex-1 overflow-y-auto p-6 md:p-10">
+				<div class="mx-auto max-w-5xl space-y-10">
+					<!-- Page Header -->
+					<div class="flex items-end justify-between">
+						<div class="space-y-1">
+							<h1 class="font-['Literata'] text-2xl font-semibold text-white">
+								Growth &amp; Goals
+							</h1>
+							<p class="text-sm text-stone-400">
+								Track your active pursuits and reflect on your daily progress.
+							</p>
+						</div>
+						<button
+							class="flex items-center gap-2 rounded-lg bg-stone-800 px-4 py-2 text-sm text-white transition-colors hover:bg-stone-700"
+						>
+							<span class="material-symbols-outlined text-[18px]">add</span>
+							New Pursuit
+						</button>
+					</div>
+					<!-- Active Pursuits List -->
+					<section class="space-y-4">
+						<!-- Pursuit Card 1 -->
+						<div
+							class="group rounded-xl border border-white/5 bg-[#222222] p-6 transition-colors hover:border-yellow-500/30"
+						>
+							<div class="mb-4 flex items-start justify-between">
+								<div class="flex items-center gap-4">
+									<div
+										class="flex h-12 w-12 items-center justify-center rounded-lg bg-stone-800 text-stone-300 transition-colors group-hover:text-yellow-500"
+									>
+										<span class="material-symbols-outlined">book</span>
+									</div>
+									<div>
+										<h3 class="text-base font-medium text-white">Read "Deep Work"</h3>
+										<p class="mt-1 text-xs text-stone-500">Knowledge &amp; Learning</p>
+									</div>
+								</div>
+								<button class="text-stone-500 transition-colors hover:text-white">
+									<span class="material-symbols-outlined">more_horiz</span>
+								</button>
+							</div>
+							<div class="mt-6 space-y-2">
+								<div class="flex justify-between text-xs text-stone-400">
+									<span>Progress</span>
+									<span>65%</span>
+								</div>
+								<div class="h-1.5 w-full overflow-hidden rounded-full bg-stone-800">
+									<div class="h-1.5 rounded-full bg-yellow-500" style="width: 65%"></div>
+								</div>
+							</div>
+						</div>
+						<!-- Pursuit Card 2 -->
+						<div
+							class="group rounded-xl border border-white/5 bg-[#222222] p-6 transition-colors hover:border-yellow-500/30"
+						>
+							<div class="mb-4 flex items-start justify-between">
+								<div class="flex items-center gap-4">
+									<div
+										class="flex h-12 w-12 items-center justify-center rounded-lg bg-stone-800 text-stone-300 transition-colors group-hover:text-yellow-500"
+									>
+										<span class="material-symbols-outlined">directions_run</span>
+									</div>
+									<div>
+										<h3 class="text-base font-medium text-white">Half Marathon Training</h3>
+										<p class="mt-1 text-xs text-stone-500">Health &amp; Fitness</p>
+									</div>
+								</div>
+								<button class="text-stone-500 transition-colors hover:text-white">
+									<span class="material-symbols-outlined">more_horiz</span>
+								</button>
+							</div>
+							<div class="mt-6 space-y-2">
+								<div class="flex justify-between text-xs text-stone-400">
+									<span>Progress (Week 4/12)</span>
+									<span>33%</span>
+								</div>
+								<div class="h-1.5 w-full overflow-hidden rounded-full bg-stone-800">
+									<div class="h-1.5 rounded-full bg-yellow-500" style="width: 33%"></div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<!-- Evening Reflection -->
+					<section class="space-y-4 pt-4">
+						<div class="flex items-center gap-2 text-white">
+							<span class="material-symbols-outlined text-yellow-500">nightlight</span>
+							<h2 class="font-['Literata'] text-lg font-medium">Evening Reflection</h2>
+						</div>
+						<div
+							class="rounded-xl border border-white/5 bg-[#222222] p-1 transition-all focus-within:border-yellow-500/50"
+						>
+							<textarea
+								class="min-h-[120px] w-full resize-none border-none bg-transparent p-4 text-sm text-white placeholder-stone-600 focus:ring-0 focus:outline-none"
+								placeholder="Write your reflection here..."
+							></textarea>
+							<div class="flex items-center justify-between border-t border-white/5 p-2">
+								<div class="flex gap-1">
+									<button
+										class="rounded-lg p-1.5 text-stone-500 transition-colors hover:text-white"
+									>
+										<span class="material-symbols-outlined text-[18px]">format_bold</span>
+									</button>
+									<button
+										class="rounded-lg p-1.5 text-stone-500 transition-colors hover:text-white"
+									>
+										<span class="material-symbols-outlined text-[18px]">link</span>
+									</button>
+								</div>
+								<button
+									class="rounded-lg bg-yellow-500 px-4 py-1.5 text-sm font-medium text-black transition-colors hover:bg-yellow-400"
+								>
+									Save
+								</button>
+							</div>
+						</div>
+					</section>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>
