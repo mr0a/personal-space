@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-bg-primary: var(--color-bg-primary);
+	--color-bg-secondary: var(--color-bg-secondary);
+	--color-bg-tertiary: var(--color-bg-tertiary);
+	--color-border-color: var(--color-border-color);
+
+	--color-text-primary: var(--color-text-primary);
+	--color-text-secondary: var(--color-text-secondary);
+
+	--color-accent-primary: var(--color-accent-primary);
+	--color-accent-primary-transparent: var(--color-accent-primary-transparent);
+	--color-accent-secondary: var(--color-accent-secondary);
+
+	--font-sans: 'Inter', sans-serif;
+	--font-serif: 'Noto Serif', serif;
+}
+
+@layer base {
+	:root {
+		/* Define the light blue theme as default */
+		--color-bg-primary: #121212;
+		--color-bg-secondary: #1e1e1e;
+		--color-bg-tertiary: #2a2a2a;
+		--color-border-color: #333333;
+
+		--color-text-primary: #ffffff;
+		--color-text-secondary: #a0a0a0;
+
+		/* Light Blue Accent */
+		--color-accent-primary: #3b82f6; /* Blue 500 */
+		--color-accent-primary-transparent: rgba(59, 130, 246, 0.1);
+		--color-accent-secondary: #1d4ed8; /* Blue 700 */
+	}
+
+	/* Optional: Gold/Yellow theme fallback map for reference */
+	[data-theme='gold'] {
+		--color-accent-primary: #ffd700;
+		--color-accent-primary-transparent: rgba(255, 215, 0, 0.1);
+		--color-accent-secondary: #b39700;
+	}
+
+	body {
+		background-color: var(--color-bg-primary);
+		color: var(--color-text-primary);
+	}
+
+	.material-symbols-outlined {
+		font-variation-settings:
+			'FILL' 0,
+			'wght' 400,
+			'GRAD' 0,
+			'opsz' 24;
+	}
+	.material-symbols-outlined.fill {
+		font-variation-settings:
+			'FILL' 1,
+			'wght' 400,
+			'GRAD' 0,
+			'opsz' 24;
+	}
+}
